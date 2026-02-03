@@ -1,0 +1,1088 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;         
+}
+
+/*LOGO*/
+.logo {
+  width: 25%;
+  display: block;
+  margin: auto;
+  /* margin-bottom: 20px; */
+  padding: 30px;
+}
+
+
+/* NAVIGATION */
+.navbar {
+    background-color: #DDBF80;
+}
+
+.navbar ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) ;
+    list-style: none;
+}
+
+.navbar a {
+    font-family: 'Cinzel';
+    display: block;
+    text-align: center;
+    padding: 12px 0;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    border-right: 1px solid black;
+}
+
+.navbar a:hover:not(.active) {
+    background-color: #d4b06a ;
+  font-weight: 700;
+}
+
+.navbar ul li a.active{
+    background-color: #d4b06a ;
+  font-weight: 700;
+}
+
+
+            /* IMAGES */
+.imgpara {
+    font-family: 'Plus Jakarta Sans';
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+    padding: 20px;
+}
+
+.img {
+    display: flex;
+    flex-direction: row;
+    /* gap: 20px; */
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+     
+.img1 img{
+    border-radius: 30px;
+    border: 2px solid #DDBF80;
+    height: auto;
+    width: 80%;
+    display: block;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.img2 img{
+    border-radius: 30px;
+    border: 2px solid #DDBF80;
+    height: auto;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.img1{
+    margin-top: 30px;
+    margin-bottom: 130px;
+}
+
+.img2{
+    
+    margin-top: 130px;
+    margin-bottom: 30px;
+}
+
+    .img1 figcaption{
+        font-size: 20px;
+    font-family: 'Plus Jakarta Sans';
+    font-style: italic;
+    margin-top: 10px;
+    }
+    .img2 figcaption{
+      text-align: end;
+    font-size: 20px;
+    font-family: 'Plus Jakarta Sans';
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+
+
+            .celebrations{
+                background-color: #DDBF80;
+            }
+
+            .celebrations h2{
+                font-family: 'Cinzel';
+                font-size: 24px;
+                text-align: center;
+                color: black;
+                padding-top: 40px;
+            }
+
+            .celebrations h2 span{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 24px;
+                font-weight: 400;
+            }
+
+            .celebrations h2 span span {
+                font-style: italic;
+            }
+
+            .celebrations p{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 20px;
+                padding: 20px 60px 60px 60px;
+                text-align: center;
+                color: #000;
+
+            }
+
+            .celebrations p span{
+                font-weight: 700;
+            }
+
+
+            /* GALLERY */
+            .indoor-section{
+                padding: 60px 0;
+
+            }
+
+            .indoor{
+                font-family: 'Cinzel';
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .indoor-list p{
+                padding: 30px 80px 0 80px;
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+            }
+
+            .indoor-list ul{
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+                list-style-position: inside;
+                margin-top: 30px;
+            }
+
+            .indoor-gallery{
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 30px;
+                margin-top: 20px;
+                padding: 0 10px;
+
+            }
+
+            .indoor-gallery img{
+                height: 420px;
+                width: 100%;
+                border-radius: 30px;
+                object-fit: cover;
+            }
+
+            .indoor-gallery .image-box{
+                padding-top: 45px;
+            }
+
+            /* .indoor-gallery .image-box1{
+                padding : 0;
+            } */
+
+            .indoor-gallery figcaption{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 28px;
+                font-style: italic;
+                font-weight: 500;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+
+            .indoor-gallery .image{
+                border: 2px solid #DDBF80;
+            }
+
+
+
+
+
+            .outdoor-section{
+                padding: 60px 0;
+                background-color: #DDBF80;
+                color: #000;
+            }
+
+            .outdoor{
+                font-family: 'Cinzel';
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .outdoor-list p{
+                padding: 30px 80px 0 80px;
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+            }
+
+            .outdoor-list ul{
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+                list-style-position: inside;
+                margin-top: 30px;
+            }
+
+            .outdoor-gallery{
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 30px;
+                margin-top: 20px;
+                padding: 0 10px;
+
+            }
+
+            .outdoor-gallery img{
+                height: 420px;
+                width: 100%;
+                border-radius: 30px;
+                object-fit: cover;
+            }
+
+            .outdoor-gallery .image-box{
+                padding: 45px 0;
+            }
+
+            /* .outdoor-gallery .image-box1{
+                padding: 0;
+            } */
+
+            .outdoor-gallery figcaption{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 28px;
+                font-style: italic;
+                font-weight: 500;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+
+            .outdoor-gallery .image{
+                border: 2px solid #000;
+            }
+
+
+
+
+            .kitchen-section{
+                padding: 60px 0;
+            }
+
+            .kitchen{
+                font-family: 'Cinzel';
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .kitchen-list p{
+                padding: 30px 80px 0 80px;
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+            }
+
+            .kitchen-list ul{
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+                list-style-position: inside;
+                margin-top: 30px;
+            }
+
+            .kitchen-gallery{
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+                margin-top: 20px;
+                padding: 0 10px;
+
+            }
+
+            .kitchen-gallery img{
+                height: 420px;
+                width: 100%;
+                border-radius: 30px;
+                object-fit: cover;
+            }
+
+            .kitchen-gallery .image-box{
+                padding: 45px 0;
+            }
+
+            /* .outdoor-gallery .image-box1{
+                padding: 0;
+            } */
+
+            .kitchen-gallery figcaption{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 28px;
+                font-style: italic;
+                font-weight: 500;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+
+            .kitchen-gallery .image{
+                border: 2px solid #DDBF80;
+            }
+
+
+
+
+
+            .dressing-section{
+                padding: 60px 0;
+                background-color: #DDBF80;
+                color: #000;
+            }
+
+            .dressing{
+                font-family: 'Cinzel';
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .dressing-list p{
+                padding: 30px 80px 0 80px;
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+            }
+
+            .dressing-list ul{
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+                list-style-position: inside;
+                margin-top: 30px;
+            }
+
+            .dressing-gallery{
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+                margin-top: 20px;
+                padding: 0 10px;
+
+            }
+
+            .dressing-gallery img{
+                height: 420px;
+                width: 100%;
+                border-radius: 30px;
+                object-fit: cover;
+            }
+
+            .dressing-gallery .image-box{
+                padding: 45px 0;
+            }
+
+            /* .outdoor-gallery .image-box1{
+                padding: 0;
+            } */
+
+            .dressing-gallery figcaption{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 28px;
+                font-style: italic;
+                font-weight: 500;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+
+            .dressing-gallery .image{
+                border: 2px solid #000;
+            }
+
+
+
+
+            .other-section{
+                padding: 60px 0;
+            }
+
+            .other{
+                font-family: 'Cinzel';
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .other-list p{
+                padding: 30px 80px 0 80px;
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+            }
+
+            .other-list ul{
+                font-family: 'Plus Jakarta Sans';
+                font-weight: 300;
+                list-style-position: inside;
+                margin-top: 30px;
+            }
+
+            .other-gallery{
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 30px;
+                margin-top: 20px;
+                padding: 0 10px;
+
+            }
+
+            .other-gallery img{
+                height: 420px;
+                width: 100%;
+                border-radius: 30px;
+                object-fit: cover;
+            }
+
+            .other-gallery .image-box{
+                padding: 45px 0;
+            }
+
+            /* .indoor-gallery .image-box1{
+                padding: 0;
+            } */
+
+            .other-gallery figcaption{
+                font-family: 'Plus Jakarta Sans';
+                font-size: 28px;
+                font-style: italic;
+                font-weight: 500;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+
+            .other-gallery .image{
+                border: 2px solid #DDBF80;
+            }
+            
+
+            footer {
+  background: #DDBF80;
+  text-align: center;
+  padding: 20px;
+  color: #000000;
+}
+
+            .foot {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+ font-family: 'Plus Jakarta Sans';
+}
+
+.foot1{
+  margin-top: 20px;
+  font-family: 'Cinzel'
+}
+
+
+/* TAB 1024px */
+@media (max-width: 1024px) {
+
+  .logo{
+  width: 30%;
+  /* display: block; */
+  margin: auto;
+  /* margin-bottom: 10px; */
+  /* padding: 30px; */
+  }
+
+  /* Navbar */
+  .navbar ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar a{
+    border-bottom: 1px solid #000;
+    font-size: 14px;
+  }
+
+
+  /* Image section */
+
+  .imgpara{
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .img {
+    flex-direction: row;
+  }
+
+  .img1{
+    margin-top: 30px;
+    margin-bottom: 80px;
+  }
+  .img2 {
+    margin-top: 80px;
+    margin-bottom: 30px;
+  }
+
+  .img1 img{
+    width: 80%;
+    height: auto;
+  }
+  .img2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .img1 figcaption{
+    font-size: 16px;
+  }
+
+  .img2 figcaption{
+    font-size: 16px;
+    text-align: end;
+  }
+
+  /* Celebrations */
+  .celebrations h2{
+    font-size: 20px;
+  }
+
+  .celebrations h2 span{
+    font-size: 20px;
+  }
+
+  .celebrations p{
+    font-size: 16px;
+  }
+
+  .celebrations p span{
+    font-weight: 600;
+  }
+
+  /* Galleries */
+
+  .indoor-section{
+    padding: 40px 0;
+  }
+
+  .indoor {
+    font-size: 16px;
+  }
+
+  .indoor-list p{
+    font-weight: 200;
+  }
+
+  .indoor-list ul{
+    font-weight: 200;
+    margin-top: 10px;
+  }
+  
+  .indoor-gallery figcaption{
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .outdoor-section{
+    padding: 40px 0;
+  }
+
+  .outdoor {
+    font-size: 16px;
+  }
+
+  .outdoor-list p{
+    font-weight: 200;
+  }
+
+  .outdoor-list ul{
+    font-weight: 200;
+    margin-top: 10px;
+  }
+
+  .outdoor-gallery figcaption{
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .kitchen-section{
+    padding: 40px 0;
+  }
+
+  .kitchen {
+    font-size: 16px;
+  }
+
+  .kitchen-list p{
+    font-weight: 200;
+  }
+
+  .kitchen-list ul{
+    font-weight: 200;
+    margin-top: 10px;
+  }
+
+  .kitchen-gallery figcaption{
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .dressing-section{
+    padding: 40px 0;
+  }
+
+  .dressing {
+    font-size: 16px;
+  }
+
+  .dressing-list p{
+    font-weight: 200;
+  }
+
+  .dressing-list ul{
+    font-weight: 200;
+    margin-top: 10px;
+  }
+
+  .dressing-gallery figcaption{
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+  .other-section{
+    padding: 40px 0;
+  }
+
+  .other {
+    font-size: 16px;
+  }
+
+  .other-list p{
+    font-weight: 200;
+  }
+
+  .other-list ul{
+    font-weight: 200;
+    margin-top: 10px;
+  }
+
+
+  .other-gallery figcaption{
+    font-size: 24px;
+    font-weight: 400;
+  }
+
+
+  .indoor-gallery,
+  .outdoor-gallery,
+  .other-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 0;
+  }
+
+  .kitchen-gallery,
+  .dressing-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 0;
+  }
+
+
+  /* Text padding */
+  .celebrations p,
+  .indoor-list p,
+  .outdoor-list p,
+  .kitchen-list p,
+  .dressing-list p,
+  .other-list p {
+    padding: 20px 40px;
+  }
+
+  .foot{
+    font-size: 14px;
+  }
+
+  .foot1{
+    font-size: 14px;
+  }
+}
+
+/* MOBILE 768px */
+@media (max-width: 768px) {
+
+.logo{
+  width: 50%;
+  /* display: block; */
+  margin: auto;
+  /* margin-bottom: 10px; */
+  /* padding: 30px; */
+  }
+
+  body {
+    text-align: center;
+  }
+
+  /* Navbar */
+  .navbar ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .navbar a {
+    padding: 10px 0;
+    font-size: 12px;
+    border-right: 1px solid black;
+    border-bottom: none;
+  }
+
+  /* Headings */
+  /* h2 {
+    font-size: 20px;
+  } */
+
+  /* Image text */
+  .imgpara {
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  /* Main images */
+  .img {
+    flex-direction: column;
+    padding: 20px 30px;
+  }
+
+  .img1{
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .img2 {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .img1 figcaption{
+    justify-self: start;
+  }
+
+  .img2 figcaption{
+    justify-self: end;
+  }
+
+  .img1 img{
+    width: 60%;
+    height: auto;
+    justify-self: start;
+  }
+  .img2 img {
+    width: 60%;
+    height: auto;
+    justify-self: end;
+  }
+
+  /* Celebrations */
+  .celebrations h2{
+    font-size: 18px;
+  }
+
+  .celebrations h2 span{
+    font-size: 18px;
+  }
+
+  .celebrations p{
+    font-size: 14px;
+  }
+
+  .celebrations p span{
+    font-weight: 600;
+  }
+
+  /* All galleries */
+
+  .indoor-section,
+  .outdoor-section,
+  .kitchen-section,
+  .dressing-section,
+  .other-section {
+    padding: 30px 0;
+  }
+
+  .indoor-list ul,
+  .outdoor-list ul,
+  .kitchen-list ul,
+  .dressing-list ul,
+  .other-list ul
+  {
+    font-weight: 200;
+    margin-top: 5px;
+  }
+
+   .indoor-gallery .image-box{
+                padding: 0;
+            }
+    .outdoor-gallery .image-box{
+        padding: 0;
+    }
+    .kitchen-gallery .image-box{
+                padding: 0;
+            }
+    .dressing-gallery .image-box{
+        padding: 0;
+    }
+    .other-gallery .image-box{
+        padding: 0;
+    }
+
+
+.indoor-gallery figcaption,
+.outdoor-gallery figcaption,
+.kitchen-gallery figcaption,
+.dressing-gallery figcaption,
+.other-gallery figcaption {
+    font-size: 22px;
+    font-weight: 300;
+}
+
+
+  .indoor-gallery,
+  .outdoor-gallery,
+  .kitchen-gallery,
+  .dressing-gallery,
+  .other-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .indoor-gallery img,
+  .outdoor-gallery img,
+  .kitchen-gallery img,
+  .dressing-gallery img,
+  .other-gallery img {
+    height: auto;
+    width: 70%;
+  }
+
+  /* Paragraph spacing */
+  .celebrations p,
+  .indoor-list p,
+  .outdoor-list p,
+  .kitchen-list p,
+  .dressing-list p,
+  .other-list p {
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+
+  /* Footer */
+  .foot {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .foot1{
+    font-size: 14px;
+  }
+}
+
+
+/* MOBILE 480px */
+
+
+
+@media (max-width: 480px) {
+
+.logo{
+  width: 70%;
+  /* display: block; */
+  margin: auto;
+  /* margin-bottom: 10px; */
+  /* padding: 30px; */
+  }
+
+  body {
+    text-align: center;
+  }
+
+  /* Navbar */
+  .navbar ul {
+    grid-template-columns: repeat(4,1fr);
+  }
+
+  .navbar a {
+    padding: 8px 0;
+    /* border-right: none; */
+    border-right: 1px solid black;
+    font-size: 10px;
+  }
+
+  /* Headings */
+  /* h2 {
+    font-size: 20px;
+  } */
+
+  /* Image text */
+  .imgpara {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  /* Main images */
+  .img {
+    flex-direction: column;
+    padding: 15px 15px;
+  }
+
+  .img1{
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .img2 {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .img1 figcaption{
+    justify-self: start;
+    font-size: 10px;
+  }
+
+  .img2 figcaption{
+    justify-self: end;
+    font-size: 10px;
+  }
+
+  .img1 img{
+    width: 60%;
+    height: auto;
+    justify-self: start;
+  }
+  .img2 img {
+    width: 60%;
+    height: auto;
+    justify-self: end;
+  }
+
+  /* Celebrations */
+  .celebrations h2,
+  .celebrations h2 span {
+    font-size: 16px;
+  }
+
+  /* .celebrations h2 span{
+    font-size: 16px;
+  } */
+
+  .celebrations p{
+    font-size: 12px;
+  }
+
+  .celebrations p span{
+    font-weight: 600;
+  }
+
+
+  /* All galleries */
+
+  .indoor-section,
+  .outdoor-section,
+  .kitchen-section,
+  .dressing-section,
+  .other-section {
+    padding: 30px 0;
+  }
+
+  .indoor-list ul,
+  .outdoor-list ul,
+  .kitchen-list ul,
+  .dressing-list ul,
+  .other-list ul
+  {
+    font-weight: 100;
+    margin-top: 4px;
+  }
+
+   .indoor-gallery .image-box,
+   .outdoor-gallery .image-box,
+   .kitchen-gallery .image-box,
+   .dressing-gallery .image-box,
+   .other-gallery .image-box {
+                padding: 0;
+            }
+    /* .outdoor-gallery .image-box{
+        padding: 0;
+    }
+    .kitchen-gallery .image-box{
+                padding: 0;
+            }
+    .dressing-gallery .image-box{
+        padding: 0;
+    }
+    .other-gallery .image-box{
+        padding: 0;
+    } */
+
+
+.indoor-gallery figcaption,
+.outdoor-gallery figcaption,
+.kitchen-gallery figcaption,
+.dressing-gallery figcaption,
+.other-gallery figcaption {
+    font-size: 18px;
+    font-weight: 200;
+}
+
+
+  .indoor-gallery,
+  .outdoor-gallery,
+  .kitchen-gallery,
+  .dressing-gallery,
+  .other-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .indoor-gallery img,
+  .outdoor-gallery img,
+  .kitchen-gallery img,
+  .dressing-gallery img,
+  .other-gallery img {
+    height: auto;
+    width: 80%;
+  }
+
+  /* Paragraph spacing */
+  .celebrations p,
+  .indoor-list p,
+  .outdoor-list p,
+  .kitchen-list p,
+  .dressing-list p,
+  .other-list p {
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+
+  /* Footer */
+  .foot {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  .foot1{
+    font-size: 13px;
+  }
+}
+

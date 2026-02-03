@@ -1,0 +1,219 @@
+/* General Styles */
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Section */
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    /* font-size: 1.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px; */
+    font-family: 'Cinzel';
+    /* font-size: 24px; */
+    font-weight: 700;
+}
+
+.hero-section .subtitle {
+    /* font-style: italic;
+    color: #ccc;
+    font-size: 0.9rem; */
+
+    font-family: 'Plus Jakarta Sans';
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.hero-section .description {
+    font-weight: bold;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+/* Event Rows */
+.event-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 200px;
+    gap: 50px;
+}
+
+.event-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.content {
+    flex: 1;
+}
+
+.content h2 {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 0.9rem;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #e3c48d; /* Gold-ish color */
+    color: #000;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-style: italic;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #c9ac7a;
+}
+
+/* Overlapping Image Stack */
+.image-stack {
+    position: relative;
+    flex: 2;
+    min-height: 400px;
+}
+
+.image-stack img {
+    width: 70%;
+    height: 300px;
+    border-radius: 15px;
+    border: 1px solid #e3c48d;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.img-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* z-index: 1;   */
+}
+
+.img-bottom {
+    position: absolute;
+    top: 200px;
+    bottom: 0;
+    right: 0;
+    z-index: 2;
+}
+
+@media (max-width: 1024px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .hero-section {
+        padding: 40px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.3rem;
+    }
+
+    .hero-section .description {
+        font-size: 0.9rem;
+    }
+
+    .event-row {
+        gap: 30px;
+        margin-bottom: 140px;
+    }
+
+    .content h2 {
+        font-size: 1.1rem;
+    }
+
+    .content p {
+        font-size: 0.85rem;
+    }
+
+    .image-stack {
+        min-height: 350px;
+    }
+
+    .image-stack img {
+        width: 75%;
+        height: 260px;
+    }
+
+    .img-bottom {
+        top: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .event-row,
+    .event-row.reverse {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 120px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .content h2 {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+
+    .content p {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        margin-top: 10px;
+    }
+
+    .image-stack {
+        width: 100%;
+        min-height: 380px;
+        margin-top: 30px;
+    }
+
+    .image-stack img {
+        width: 65%;
+        height: 240px;
+        /* left: 50%; */
+        /* transform: translateX(-50%); */
+    }
+
+    /* .img-top {
+        top: 0;
+        z-index: 1;
+    }
+
+    .img-bottom {
+        top: 180px;
+        z-index: 2;
+    } */
+}
+
